@@ -53,17 +53,19 @@ It must provide secure access for patients, doctors, administrators, and staff w
 ## COMMUNICATION DIAGRAM:
 
 
-<img width="1062" height="757" alt="image" src="https://github.com/user-attachments/assets/88ae2369-4a48-4b9a-92f4-56a059f5d4e9" />
+<img width="677" height="552" alt="image" src="https://github.com/user-attachments/assets/750c8e98-34e9-4a7f-92ce-74c14bfadae9" />
+
 
 ## ACTIVITY DIAGRAM:
 
-<img width="1127" height="891" alt="image" src="https://github.com/user-attachments/assets/fbe1a3df-2ebc-4df9-9798-9b91a7d7b027" />
+<img width="716" height="581" alt="image" src="https://github.com/user-attachments/assets/81ee0a1a-fd36-4584-913a-8d1500f5d534" />
+
 
 
 ## PACKAGE DIAGRAM:
 
 
-<img width="990" height="717" alt="image" src="https://github.com/user-attachments/assets/de0a1c27-4595-4b4a-a9e2-2590e0172681" />
+<img width="682" height="557" alt="image" src="https://github.com/user-attachments/assets/83b0f41a-2de8-4c46-a686-9d05b6d49277" />
 
 
 
